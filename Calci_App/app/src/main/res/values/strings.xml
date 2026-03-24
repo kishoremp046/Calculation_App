@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Calci_App</string>
+
+
+    <string name="divide">Cannot Divide by zero</string>
+    <string name="empty">Please Enter values</string>
+    <string name="calci">Calculator</string>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@color/black">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/calci"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:layout_marginTop="40dp"
+        android:id="@+id/result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="48sp"
+        android:textColor="#00d9ff"
+        android:text="0"
+        tools:ignore="HardcodedText"
+        android:gravity="end"
+        android:fontFamily="sans-serif-medium"
+        android:padding="20dp"
+        android:background="#0f3460"
+        android:elevation="8dp"/>
+
+    <EditText
+        android:background="@drawable/text_border"
+        android:id="@+id/value1ED"
+        android:layout_marginTop="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:hint="Enter Value 1"
+        android:textColorHint="@color/white"
+        tools:ignore="HardcodedText"
+        android:padding="20dp"
+        android:inputType="number"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp" />
+
+    <EditText
+        android:background="@drawable/text_border"
+        android:id="@+id/value2ED"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:inputType="number"
+        android:hint="Enter Value 2"
+        android:textColorHint="@color/white"
+        tools:ignore="HardcodedText"
+        android:padding="20dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp" />
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:layout_marginTop="25dp"
+        tools:ignore="HardcodedText">
+
+
+        <Button
+            android:id="@+id/AddBtn"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="+"
+            android:background="@color/black"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center" />
+
+        <Button
+            android:id="@+id/SubBtn"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:background="@color/black"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center"/>
+
+        <Button
+            android:id="@+id/MulBtn"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="x"
+            android:textSize="20sp"
+            android:background="@color/black"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center"/>
+
+        <Button
+            android:id="@+id/DivBtn"
+            android:layout_width="250dp"
+            android:background="@color/black"
+            android:layout_height="wrap_content"
+            android:text="÷"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center"/>
+
+    </LinearLayout>
+</LinearLayout>
